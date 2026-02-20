@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema Interativo</title>
+    <style>
+        body{
+            font-family: Arial;
+            text-align: center;
+            margin-top: 50px;
+            transition: 0.5s;
+        }
+        button{
+            padding: 10px;
+            margin: 5px;
+            cursor: pointer;
+        }
+        input{
+            padding: 8px;
+        }
+        .erro{
+            color: red;
+        }
+    </style>
+</head>
+<body>
+
+   <h1 id="saudacao"></h1>
+   <h3 id="dataatual"></h3>
+   <h3 id="relogio"></h3>
+
+   <input type="text" id="nome" placeholder="Digite seu nome:" maxlength="15">
+   <p id="contador"></p>
+
+   <button id="btnEnviar" onclick="MostrarNome()">Enviar</button>
+   <button onclick="Limpar()">Limpar</button>
+
+   <h2 id="nomeformatado">Seu nome será exibido aqui</h2>
+
+   <button onclick="Sortear()">Sortear Número</button>
+   <h2 id="numero">O número sorteado aparecerá aqui</h2>
+
+   <button onclick="MudarCor()">Mudar Cor</button>
+   <button onclick="PausarRelogio()">Pausar Relógio</button>
+
+   <script src="script.js"></script>
+</body>
+</html>
